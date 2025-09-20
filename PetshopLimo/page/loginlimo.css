@@ -1,0 +1,114 @@
+body {
+    font-family: 'Vazir', 'Noto Sans JP', sans-serif;
+    background-image: url("img/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #000000;
+}
+
+.container {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.1));
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(145, 1, 255, 0.3);
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid rgba(255, 255, 255, 0.086);
+}
+
+h4 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(179, 0, 255);
+    padding: 10px 20px;
+    border-radius: 8px;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(72, 13, 120, 0.39);
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #000000;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ba73a0fb;
+    border-radius: 4px;
+    background-color: rgba(238, 176, 215, 0.74);
+    color: white;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #b84dff;
+    box-shadow: 0 0 5px #b84dff;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: rgba(217, 0, 255, 0.2);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid rgba(85, 0, 255, 0.4);
+    color: rgb(110, 0, 157);
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: rgba(192, 31, 255, 0.361);
+}
+
+.switch {
+    text-align: center;
+    margin-top: 10px;
+    cursor: pointer;
+    color: #0033ff;
+    font-weight: bold;
+}
+
+.message {
+    text-align: center;
+    margin-top: 10px;
+    color: #ff4744;
+    font-weight: bold;
+}
+
+.input-wrapper {
+    position: relative;
+}
+
+
+.eye-icon {
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 20px;
+    color: #ff4d4d;
+    z-index: 2;
+    transition: color 0.3s ease;
+}
+
+.eye-icon:hover {
+    color: #fff;
+}
